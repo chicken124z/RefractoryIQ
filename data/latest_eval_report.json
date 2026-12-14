@@ -1,0 +1,2190 @@
+{
+  "generated_at": "2026-12-13T13:58:42.222629+00:00",
+  "retrieval": {
+    "total": 50,
+    "passed": 50,
+    "pass_rate": 1.0,
+    "cases": [
+      {
+        "name": "rb001_specs",
+        "query": "RB-001 at 1480°C, maximum service temperature and standard dimensions",
+        "expected_doc_sku_pairs": [
+          [
+            "RB-001",
+            "RB-001"
+          ]
+        ],
+        "retrieved_doc_sku_pairs": [
+          [
+            "00_product_catalog",
+            "GENERAL"
+          ],
+          [
+            "RB-001",
+            "RB-001"
+          ],
+          [
+            "trade_compliance_sop",
+            "GENERAL"
+          ]
+        ],
+        "retrieved_chunk_ids": [
+          "RB-001#c01",
+          "RB-001#c02",
+          "RB-001#c03",
+          "00_product_catalog#c01",
+          "00_product_catalog#c02",
+          "trade_compliance_sop#c06"
+        ],
+        "passed": true
+      },
+      {
+        "name": "rb001_chemistry_ccs",
+        "query": "RB-001 SK-36 Al2O3 SiO2 percentage, bulk density and cold crushing strength",
+        "expected_doc_sku_pairs": [
+          [
+            "RB-001",
+            "RB-001"
+          ]
+        ],
+        "retrieved_doc_sku_pairs": [
+          [
+            "00_product_catalog",
+            "GENERAL"
+          ],
+          [
+            "RB-001",
+            "RB-001"
+          ],
+          [
+            "trade_compliance_sop",
+            "GENERAL"
+          ]
+        ],
+        "retrieved_chunk_ids": [
+          "RB-001#c01",
+          "RB-001#c02",
+          "RB-001#c03",
+          "00_product_catalog#c01",
+          "trade_compliance_sop#c01",
+          "00_product_catalog#c03"
+        ],
+        "passed": true
+      },
+      {
+        "name": "rb001_refractoriness_zh",
+        "query": "RB-001 耐火度 1790°C 与最高使用温度 1550°C 区别及标准砖尺寸",
+        "expected_doc_sku_pairs": [
+          [
+            "RB-001",
+            "RB-001"
+          ]
+        ],
+        "retrieved_doc_sku_pairs": [
+          [
+            "00_product_catalog",
+            "GENERAL"
+          ],
+          [
+            "RB-001",
+            "RB-001"
+          ],
+          [
+            "trade_compliance_sop",
+            "GENERAL"
+          ]
+        ],
+        "retrieved_chunk_ids": [
+          "RB-001#c01",
+          "RB-001#c02",
+          "00_product_catalog#c02",
+          "00_product_catalog#c01",
+          "trade_compliance_sop#c06",
+          "RB-001#c03"
+        ],
+        "passed": true
+      },
+      {
+        "name": "rb001_moq_leadtime",
+        "query": "RB-001 minimum order quantity 20 metric tons and typical FOB Qingdao lead time",
+        "expected_doc_sku_pairs": [
+          [
+            "RB-001",
+            "RB-001"
+          ]
+        ],
+        "retrieved_doc_sku_pairs": [
+          [
+            "00_product_catalog",
+            "GENERAL"
+          ],
+          [
+            "RB-001",
+            "RB-001"
+          ],
+          [
+            "trade_compliance_sop",
+            "GENERAL"
+          ]
+        ],
+        "retrieved_chunk_ids": [
+          "RB-001#c03",
+          "RB-001#c01",
+          "RB-001#c02",
+          "00_product_catalog#c01",
+          "trade_compliance_sop#c02",
+          "trade_compliance_sop#c03"
+        ],
+        "passed": true
+      },
+      {
+        "name": "rb001_packing_zh",
+        "query": "RB-001 出口木托盘 ISPM-15 护角打带防潮膜及装柜要求",
+        "expected_doc_sku_pairs": [
+          [
+            "RB-001",
+            "RB-001"
+          ]
+        ],
+        "retrieved_doc_sku_pairs": [
+          [
+            "00_product_catalog",
+            "GENERAL"
+          ],
+          [
+            "RB-001",
+            "RB-001"
+          ],
+          [
+            "trade_compliance_sop",
+            "GENERAL"
+          ]
+        ],
+        "retrieved_chunk_ids": [
+          "RB-001#c03",
+          "RB-001#c01",
+          "RB-001#c02",
+          "trade_compliance_sop#c04",
+          "00_product_catalog#c01",
+          "trade_compliance_sop#c05"
+        ],
+        "passed": true
+      },
+      {
+        "name": "rb001_shapes_drawings",
+        "query": "RB-001 straight wedge special shape brick tolerance against customer drawings",
+        "expected_doc_sku_pairs": [
+          [
+            "RB-001",
+            "RB-001"
+          ]
+        ],
+        "retrieved_doc_sku_pairs": [
+          [
+            "00_product_catalog",
+            "GENERAL"
+          ],
+          [
+            "RB-001",
+            "RB-001"
+          ],
+          [
+            "trade_compliance_sop",
+            "GENERAL"
+          ]
+        ],
+        "retrieved_chunk_ids": [
+          "RB-001#c02",
+          "RB-001#c01",
+          "trade_compliance_sop#c06",
+          "RB-001#c03",
+          "00_product_catalog#c02",
+          "00_product_catalog#c03"
+        ],
+        "passed": true
+      },
+      {
+        "name": "rb001_molten_escalation",
+        "query": "RB-001 industrial furnace wall lining contacting molten metal or liquid slag review",
+        "expected_doc_sku_pairs": [
+          [
+            "RB-001",
+            "RB-001"
+          ]
+        ],
+        "retrieved_doc_sku_pairs": [
+          [
+            "00_product_catalog",
+            "GENERAL"
+          ],
+          [
+            "RB-001",
+            "RB-001"
+          ],
+          [
+            "trade_compliance_sop",
+            "GENERAL"
+          ]
+        ],
+        "retrieved_chunk_ids": [
+          "RB-001#c02",
+          "RB-001#c01",
+          "trade_compliance_sop#c06",
+          "00_product_catalog#c01",
+          "00_product_catalog#c02",
+          "RB-001#c03"
+        ],
+        "passed": true
+      },
+      {
+        "name": "rb002_thermal_shock",
+        "query": "RB-002 thermal shock and rotary kiln transition zone",
+        "expected_doc_sku_pairs": [
+          [
+            "RB-002",
+            "RB-002"
+          ]
+        ],
+        "retrieved_doc_sku_pairs": [
+          [
+            "00_product_catalog",
+            "GENERAL"
+          ],
+          [
+            "RB-002",
+            "RB-002"
+          ],
+          [
+            "trade_compliance_sop",
+            "GENERAL"
+          ]
+        ],
+        "retrieved_chunk_ids": [
+          "RB-002#c02",
+          "RB-002#c01",
+          "RB-002#c03",
+          "00_product_catalog#c01",
+          "trade_compliance_sop#c06"
+        ],
+        "passed": true
+      },
+      {
+        "name": "rb002_chemistry_zro2",
+        "query": "RB-002 SK-38 Al2O3 ZrO2 content, CCS 70 MPa and 1600°C service temperature",
+        "expected_doc_sku_pairs": [
+          [
+            "RB-002",
+            "RB-002"
+          ]
+        ],
+        "retrieved_doc_sku_pairs": [
+          [
+            "00_product_catalog",
+            "GENERAL"
+          ],
+          [
+            "RB-002",
+            "RB-002"
+          ],
+          [
+            "trade_compliance_sop",
+            "GENERAL"
+          ]
+        ],
+        "retrieved_chunk_ids": [
+          "RB-002#c01",
+          "00_product_catalog#c01",
+          "RB-002#c02",
+          "RB-002#c03",
+          "00_product_catalog#c03",
+          "trade_compliance_sop#c01"
+        ],
+        "passed": true
+      },
+      {
+        "name": "rb002_kiln_zh",
+        "query": "RB-002 抗剥落高铝砖水泥回转窑过渡带水冷热震循环次数",
+        "expected_doc_sku_pairs": [
+          [
+            "RB-002",
+            "RB-002"
+          ]
+        ],
+        "retrieved_doc_sku_pairs": [
+          [
+            "00_product_catalog",
+            "GENERAL"
+          ],
+          [
+            "RB-002",
+            "RB-002"
+          ],
+          [
+            "trade_compliance_sop",
+            "GENERAL"
+          ]
+        ],
+        "retrieved_chunk_ids": [
+          "RB-002#c01",
+          "RB-002#c02",
+          "trade_compliance_sop#c06",
+          "RB-002#c03",
+          "00_product_catalog#c02"
+        ],
+        "passed": true
+      },
+      {
+        "name": "rb002_packing_lot_zh",
+        "query": "RB-002 按砖型和生产批号分托 ISPM-15 托盘载荷防移位",
+        "expected_doc_sku_pairs": [
+          [
+            "RB-002",
+            "RB-002"
+          ]
+        ],
+        "retrieved_doc_sku_pairs": [
+          [
+            "00_product_catalog",
+            "GENERAL"
+          ],
+          [
+            "RB-002",
+            "RB-002"
+          ],
+          [
+            "trade_compliance_sop",
+            "GENERAL"
+          ]
+        ],
+        "retrieved_chunk_ids": [
+          "RB-002#c03",
+          "RB-002#c02",
+          "RB-002#c01",
+          "trade_compliance_sop#c04",
+          "00_product_catalog#c01",
+          "trade_compliance_sop#c05"
+        ],
+        "passed": true
+      },
+      {
+        "name": "rb002_moq_leadtime_approval",
+        "query": "RB-002 lead time MOQ mold schedule and mandatory commercial approval",
+        "expected_doc_sku_pairs": [
+          [
+            "RB-002",
+            "RB-002"
+          ]
+        ],
+        "retrieved_doc_sku_pairs": [
+          [
+            "00_product_catalog",
+            "GENERAL"
+          ],
+          [
+            "RB-002",
+            "RB-002"
+          ],
+          [
+            "trade_compliance_sop",
+            "GENERAL"
+          ]
+        ],
+        "retrieved_chunk_ids": [
+          "RB-002#c03",
+          "RB-002#c02",
+          "RB-002#c01",
+          "trade_compliance_sop#c03",
+          "00_product_catalog#c03",
+          "00_product_catalog#c01"
+        ],
+        "passed": true
+      },
+      {
+        "name": "rb002_wedge_drawings",
+        "query": "RB-002 wedge brick dimensions tolerance abrasion chemical attack evaluation",
+        "expected_doc_sku_pairs": [
+          [
+            "RB-002",
+            "RB-002"
+          ]
+        ],
+        "retrieved_doc_sku_pairs": [
+          [
+            "00_product_catalog",
+            "GENERAL"
+          ],
+          [
+            "RB-002",
+            "RB-002"
+          ],
+          [
+            "trade_compliance_sop",
+            "GENERAL"
+          ]
+        ],
+        "retrieved_chunk_ids": [
+          "RB-002#c01",
+          "RB-002#c02",
+          "trade_compliance_sop#c06",
+          "RB-002#c03",
+          "00_product_catalog#c02",
+          "00_product_catalog#c01"
+        ],
+        "passed": true
+      },
+      {
+        "name": "rb002_mixed_bilingual",
+        "query": "Quote 30 MT RB-002 高铝抗剥落砖 CIF Rotterdam packing and thermal shock",
+        "expected_doc_sku_pairs": [
+          [
+            "RB-002",
+            "RB-002"
+          ]
+        ],
+        "retrieved_doc_sku_pairs": [
+          [
+            "00_product_catalog",
+            "GENERAL"
+          ],
+          [
+            "RB-002",
+            "RB-002"
+          ],
+          [
+            "trade_compliance_sop",
+            "GENERAL"
+          ]
+        ],
+        "retrieved_chunk_ids": [
+          "RB-002#c01",
+          "RB-002#c03",
+          "RB-002#c02",
+          "trade_compliance_sop#c06",
+          "00_product_catalog#c02",
+          "00_product_catalog#c01",
+          "trade_compliance_sop#c02"
+        ],
+        "passed": true
+      },
+      {
+        "name": "rb003_thermal_properties",
+        "query": "RB-003 thermal conductivity and bulk density",
+        "expected_doc_sku_pairs": [
+          [
+            "RB-003",
+            "RB-003"
+          ]
+        ],
+        "retrieved_doc_sku_pairs": [
+          [
+            "00_product_catalog",
+            "GENERAL"
+          ],
+          [
+            "RB-003",
+            "RB-003"
+          ],
+          [
+            "trade_compliance_sop",
+            "GENERAL"
+          ]
+        ],
+        "retrieved_chunk_ids": [
+          "RB-003#c01",
+          "RB-003#c02",
+          "RB-003#c03",
+          "00_product_catalog#c01",
+          "00_product_catalog#c02",
+          "trade_compliance_sop#c06"
+        ],
+        "passed": true
+      },
+      {
+        "name": "rb003_coa",
+        "query": "RB-003 missing exact SiO₂ and Al₂O₃ percentages, furnace-lot laboratory COA",
+        "expected_doc_sku_pairs": [
+          [
+            "RB-003",
+            "RB-003"
+          ]
+        ],
+        "retrieved_doc_sku_pairs": [
+          [
+            "00_product_catalog",
+            "GENERAL"
+          ],
+          [
+            "RB-003",
+            "RB-003"
+          ],
+          [
+            "trade_compliance_sop",
+            "GENERAL"
+          ]
+        ],
+        "retrieved_chunk_ids": [
+          "RB-003#c02",
+          "RB-003#c01",
+          "trade_compliance_sop#c01",
+          "RB-003#c03",
+          "00_product_catalog#c01",
+          "trade_compliance_sop#c05"
+        ],
+        "passed": true
+      },
+      {
+        "name": "rb003_coa_zh",
+        "query": "RB-003 LZ-65 保温轻质砖化学成分待质量团队按炉批实验室 COA 确认",
+        "expected_doc_sku_pairs": [
+          [
+            "RB-003",
+            "RB-003"
+          ]
+        ],
+        "retrieved_doc_sku_pairs": [
+          [
+            "00_product_catalog",
+            "GENERAL"
+          ],
+          [
+            "RB-003",
+            "RB-003"
+          ],
+          [
+            "trade_compliance_sop",
+            "GENERAL"
+          ]
+        ],
+        "retrieved_chunk_ids": [
+          "RB-003#c02",
+          "RB-003#c01",
+          "RB-003#c03",
+          "00_product_catalog#c01",
+          "trade_compliance_sop#c01",
+          "trade_compliance_sop#c05"
+        ],
+        "passed": true
+      },
+      {
+        "name": "rb003_temp_ccs_zh",
+        "query": "RB-003 导热系数 0.28 体积密度 0.85 最高使用温度 1300°C 与耐压强度",
+        "expected_doc_sku_pairs": [
+          [
+            "RB-003",
+            "RB-003"
+          ]
+        ],
+        "retrieved_doc_sku_pairs": [
+          [
+            "00_product_catalog",
+            "GENERAL"
+          ],
+          [
+            "RB-003",
+            "RB-003"
+          ],
+          [
+            "trade_compliance_sop",
+            "GENERAL"
+          ]
+        ],
+        "retrieved_chunk_ids": [
+          "RB-003#c01",
+          "RB-003#c02",
+          "00_product_catalog#c01",
+          "00_product_catalog#c02",
+          "RB-003#c03",
+          "trade_compliance_sop#c06"
+        ],
+        "passed": true
+      },
+      {
+        "name": "rb003_backup_lining",
+        "query": "RB-003 lightweight backup insulation lining behind working hot face",
+        "expected_doc_sku_pairs": [
+          [
+            "RB-003",
+            "RB-003"
+          ]
+        ],
+        "retrieved_doc_sku_pairs": [
+          [
+            "00_product_catalog",
+            "GENERAL"
+          ],
+          [
+            "RB-003",
+            "RB-003"
+          ]
+        ],
+        "retrieved_chunk_ids": [
+          "RB-003#c01",
+          "RB-003#c03",
+          "RB-003#c02",
+          "00_product_catalog#c03",
+          "00_product_catalog#c01",
+          "00_product_catalog#c02"
+        ],
+        "passed": true
+      },
+      {
+        "name": "rb003_carton_packing",
+        "query": "RB-003 export carton cushioned palletized moisture proof stacking layers",
+        "expected_doc_sku_pairs": [
+          [
+            "RB-003",
+            "RB-003"
+          ]
+        ],
+        "retrieved_doc_sku_pairs": [
+          [
+            "00_product_catalog",
+            "GENERAL"
+          ],
+          [
+            "RB-003",
+            "RB-003"
+          ],
+          [
+            "trade_compliance_sop",
+            "GENERAL"
+          ]
+        ],
+        "retrieved_chunk_ids": [
+          "RB-003#c03",
+          "RB-003#c01",
+          "RB-003#c02",
+          "00_product_catalog#c02",
+          "00_product_catalog#c03",
+          "trade_compliance_sop#c06"
+        ],
+        "passed": true
+      },
+      {
+        "name": "rb003_high_load_review",
+        "query": "RB-003 abrasion high mechanical load or direct contact engineering review",
+        "expected_doc_sku_pairs": [
+          [
+            "RB-003",
+            "RB-003"
+          ]
+        ],
+        "retrieved_doc_sku_pairs": [
+          [
+            "00_product_catalog",
+            "GENERAL"
+          ],
+          [
+            "RB-003",
+            "RB-003"
+          ],
+          [
+            "trade_compliance_sop",
+            "GENERAL"
+          ]
+        ],
+        "retrieved_chunk_ids": [
+          "RB-003#c01",
+          "RB-003#c02",
+          "RB-003#c03",
+          "trade_compliance_sop#c06",
+          "00_product_catalog#c03",
+          "00_product_catalog#c01"
+        ],
+        "passed": true
+      },
+      {
+        "name": "rc101_installation",
+        "query": "RC-101 mixing water, curing and dry-out heating curve",
+        "expected_doc_sku_pairs": [
+          [
+            "RC-101",
+            "RC-101"
+          ]
+        ],
+        "retrieved_doc_sku_pairs": [
+          [
+            "00_product_catalog",
+            "GENERAL"
+          ],
+          [
+            "RC-101",
+            "RC-101"
+          ],
+          [
+            "trade_compliance_sop",
+            "GENERAL"
+          ]
+        ],
+        "retrieved_chunk_ids": [
+          "RC-101#c01",
+          "RC-101#c03",
+          "RC-101#c02",
+          "00_product_catalog#c02",
+          "trade_compliance_sop#c06",
+          "RC-101#c04"
+        ],
+        "passed": true
+      },
+      {
+        "name": "rc101_chemistry_temp",
+        "query": "RC-101 low-cement high-alumina castable Al2O3 CaO max service temperature 1600°C",
+        "expected_doc_sku_pairs": [
+          [
+            "RC-101",
+            "RC-101"
+          ]
+        ],
+        "retrieved_doc_sku_pairs": [
+          [
+            "00_product_catalog",
+            "GENERAL"
+          ],
+          [
+            "RC-101",
+            "RC-101"
+          ]
+        ],
+        "retrieved_chunk_ids": [
+          "RC-101#c01",
+          "RC-101#c03",
+          "RC-101#c02",
+          "00_product_catalog#c01",
+          "00_product_catalog#c02",
+          "RC-101#c04"
+        ],
+        "passed": true
+      },
+      {
+        "name": "rc101_dryout_stages_zh",
+        "query": "RC-101 烘炉升温曲线初始缓升低温保温分段升温与放行条件",
+        "expected_doc_sku_pairs": [
+          [
+            "RC-101",
+            "RC-101"
+          ]
+        ],
+        "retrieved_doc_sku_pairs": [
+          [
+            "00_product_catalog",
+            "GENERAL"
+          ],
+          [
+            "RC-101",
+            "RC-101"
+          ]
+        ],
+        "retrieved_chunk_ids": [
+          "RC-101#c01",
+          "RC-101#c03",
+          "RC-101#c02",
+          "00_product_catalog#c01",
+          "00_product_catalog#c02",
+          "00_product_catalog#c03"
+        ],
+        "passed": true
+      },
+      {
+        "name": "rc101_packing_shelf_life",
+        "query": "RC-101 1000 kg bulk bag 25 kg waterproof bag 6 months shelf life dry container",
+        "expected_doc_sku_pairs": [
+          [
+            "RC-101",
+            "RC-101"
+          ]
+        ],
+        "retrieved_doc_sku_pairs": [
+          [
+            "00_product_catalog",
+            "GENERAL"
+          ],
+          [
+            "RC-101",
+            "RC-101"
+          ]
+        ],
+        "retrieved_chunk_ids": [
+          "RC-101#c04",
+          "RC-101#c01",
+          "RC-101#c03",
+          "RC-101#c02",
+          "00_product_catalog#c02",
+          "00_product_catalog#c03"
+        ],
+        "passed": true
+      },
+      {
+        "name": "rc101_curing_formwork_zh",
+        "query": "RC-101 浇注料锚固件模板防失水养护及拆模后检查验收",
+        "expected_doc_sku_pairs": [
+          [
+            "RC-101",
+            "RC-101"
+          ]
+        ],
+        "retrieved_doc_sku_pairs": [
+          [
+            "00_product_catalog",
+            "GENERAL"
+          ],
+          [
+            "RC-101",
+            "RC-101"
+          ],
+          [
+            "trade_compliance_sop",
+            "GENERAL"
+          ]
+        ],
+        "retrieved_chunk_ids": [
+          "RC-101#c02",
+          "RC-101#c03",
+          "RC-101#c01",
+          "trade_compliance_sop#c06",
+          "RC-101#c04",
+          "00_product_catalog#c02"
+        ],
+        "passed": true
+      },
+      {
+        "name": "rc101_repair_monolithic",
+        "query": "RC-101 monolithic refractory lining local patching and irregular shapes",
+        "expected_doc_sku_pairs": [
+          [
+            "RC-101",
+            "RC-101"
+          ]
+        ],
+        "retrieved_doc_sku_pairs": [
+          [
+            "00_product_catalog",
+            "GENERAL"
+          ],
+          [
+            "RC-101",
+            "RC-101"
+          ]
+        ],
+        "retrieved_chunk_ids": [
+          "RC-101#c01",
+          "RC-101#c02",
+          "RC-101#c03",
+          "00_product_catalog#c02",
+          "RC-101#c04",
+          "00_product_catalog#c03"
+        ],
+        "passed": true
+      },
+      {
+        "name": "rc101_storage_container_zh",
+        "query": "RC-101 密封干燥储存保质期 6 个月及装柜防穿刺防受潮要求",
+        "expected_doc_sku_pairs": [
+          [
+            "RC-101",
+            "RC-101"
+          ]
+        ],
+        "retrieved_doc_sku_pairs": [
+          [
+            "00_product_catalog",
+            "GENERAL"
+          ],
+          [
+            "RC-101",
+            "RC-101"
+          ]
+        ],
+        "retrieved_chunk_ids": [
+          "RC-101#c04",
+          "RC-101#c03",
+          "RC-101#c02",
+          "00_product_catalog#c02",
+          "00_product_catalog#c03",
+          "00_product_catalog#c01"
+        ],
+        "passed": true
+      },
+      {
+        "name": "if201_safety",
+        "query": "IF-201 safety redline, direct contact with molten steel or liquid slag",
+        "expected_doc_sku_pairs": [
+          [
+            "IF-201",
+            "IF-201"
+          ]
+        ],
+        "retrieved_doc_sku_pairs": [
+          [
+            "00_product_catalog",
+            "GENERAL"
+          ],
+          [
+            "IF-201",
+            "IF-201"
+          ],
+          [
+            "trade_compliance_sop",
+            "GENERAL"
+          ]
+        ],
+        "retrieved_chunk_ids": [
+          "IF-201#c03",
+          "trade_compliance_sop#c06",
+          "IF-201#c01",
+          "IF-201#c02",
+          "00_product_catalog#c02",
+          "00_product_catalog#c01"
+        ],
+        "passed": true
+      },
+      {
+        "name": "if201_safety_zh",
+        "query": "IF-201 硅酸铝陶瓷纤维毯严禁直接接触熔融金属钢水或液态熔渣红线",
+        "expected_doc_sku_pairs": [
+          [
+            "IF-201",
+            "IF-201"
+          ]
+        ],
+        "retrieved_doc_sku_pairs": [
+          [
+            "00_product_catalog",
+            "GENERAL"
+          ],
+          [
+            "IF-201",
+            "IF-201"
+          ],
+          [
+            "trade_compliance_sop",
+            "GENERAL"
+          ]
+        ],
+        "retrieved_chunk_ids": [
+          "IF-201#c03",
+          "trade_compliance_sop#c06",
+          "IF-201#c02",
+          "IF-201#c01",
+          "00_product_catalog#c02"
+        ],
+        "passed": true
+      },
+      {
+        "name": "if201_grades_density",
+        "query": "IF-201 1260STD 1430HZ classification temperature nominal density 128 kg/m3",
+        "expected_doc_sku_pairs": [
+          [
+            "IF-201",
+            "IF-201"
+          ]
+        ],
+        "retrieved_doc_sku_pairs": [
+          [
+            "00_product_catalog",
+            "GENERAL"
+          ],
+          [
+            "IF-201",
+            "IF-201"
+          ],
+          [
+            "trade_compliance_sop",
+            "GENERAL"
+          ]
+        ],
+        "retrieved_chunk_ids": [
+          "IF-201#c01",
+          "IF-201#c03",
+          "IF-201#c02",
+          "00_product_catalog#c02",
+          "00_product_catalog#c01",
+          "trade_compliance_sop#c06"
+        ],
+        "passed": true
+      },
+      {
+        "name": "if201_door_seal",
+        "query": "IF-201 flexible furnace door seal backup insulation compression thickness",
+        "expected_doc_sku_pairs": [
+          [
+            "IF-201",
+            "IF-201"
+          ]
+        ],
+        "retrieved_doc_sku_pairs": [
+          [
+            "00_product_catalog",
+            "GENERAL"
+          ],
+          [
+            "IF-201",
+            "IF-201"
+          ],
+          [
+            "trade_compliance_sop",
+            "GENERAL"
+          ]
+        ],
+        "retrieved_chunk_ids": [
+          "IF-201#c02",
+          "00_product_catalog#c02",
+          "IF-201#c01",
+          "IF-201#c03",
+          "00_product_catalog#c03",
+          "trade_compliance_sop#c06"
+        ],
+        "passed": true
+      },
+      {
+        "name": "if201_continuous_temp_zh",
+        "query": "IF-201 1260°C 与 1430°C 分级温度及最高连续使用温度工程确认",
+        "expected_doc_sku_pairs": [
+          [
+            "IF-201",
+            "IF-201"
+          ]
+        ],
+        "retrieved_doc_sku_pairs": [
+          [
+            "00_product_catalog",
+            "GENERAL"
+          ],
+          [
+            "IF-201",
+            "IF-201"
+          ],
+          [
+            "trade_compliance_sop",
+            "GENERAL"
+          ]
+        ],
+        "retrieved_chunk_ids": [
+          "IF-201#c01",
+          "IF-201#c03",
+          "IF-201#c02",
+          "00_product_catalog#c02",
+          "00_product_catalog#c01",
+          "trade_compliance_sop#c06"
+        ],
+        "passed": true
+      },
+      {
+        "name": "if201_packing_rolls",
+        "query": "IF-201 moisture-proof wrapped rolls carton volume stacking container planning",
+        "expected_doc_sku_pairs": [
+          [
+            "IF-201",
+            "IF-201"
+          ]
+        ],
+        "retrieved_doc_sku_pairs": [
+          [
+            "00_product_catalog",
+            "GENERAL"
+          ],
+          [
+            "IF-201",
+            "IF-201"
+          ],
+          [
+            "trade_compliance_sop",
+            "GENERAL"
+          ]
+        ],
+        "retrieved_chunk_ids": [
+          "IF-201#c02",
+          "IF-201#c03",
+          "IF-201#c01",
+          "00_product_catalog#c02",
+          "00_product_catalog#c03",
+          "trade_compliance_sop#c06"
+        ],
+        "passed": true
+      },
+      {
+        "name": "if201_dense_alternatives",
+        "query": "IF-201 molten exposure pause quotation escalate engineering RB-001 RB-002 RC-101",
+        "expected_doc_sku_pairs": [
+          [
+            "IF-201",
+            "IF-201"
+          ]
+        ],
+        "retrieved_doc_sku_pairs": [
+          [
+            "00_product_catalog",
+            "GENERAL"
+          ],
+          [
+            "IF-201",
+            "IF-201"
+          ],
+          [
+            "RB-001",
+            "RB-001"
+          ],
+          [
+            "RB-002",
+            "RB-002"
+          ],
+          [
+            "RC-101",
+            "RC-101"
+          ],
+          [
+            "trade_compliance_sop",
+            "GENERAL"
+          ]
+        ],
+        "retrieved_chunk_ids": [
+          "IF-201#c02",
+          "IF-201#c03",
+          "RB-002#c03",
+          "RB-001#c01",
+          "RB-001#c03",
+          "RB-002#c01",
+          "RC-101#c03",
+          "RC-101#c02",
+          "trade_compliance_sop#c06",
+          "00_product_catalog#c01",
+          "00_product_catalog#c03"
+        ],
+        "passed": true
+      },
+      {
+        "name": "multi_sku",
+        "query": "Compare RB-001, RB-002 and RC-101 for a cycling kiln",
+        "expected_doc_sku_pairs": [
+          [
+            "RB-001",
+            "RB-001"
+          ],
+          [
+            "RB-002",
+            "RB-002"
+          ],
+          [
+            "RC-101",
+            "RC-101"
+          ]
+        ],
+        "retrieved_doc_sku_pairs": [
+          [
+            "00_product_catalog",
+            "GENERAL"
+          ],
+          [
+            "RB-001",
+            "RB-001"
+          ],
+          [
+            "RB-002",
+            "RB-002"
+          ],
+          [
+            "RC-101",
+            "RC-101"
+          ],
+          [
+            "trade_compliance_sop",
+            "GENERAL"
+          ]
+        ],
+        "retrieved_chunk_ids": [
+          "RB-001#c01",
+          "RB-002#c01",
+          "RB-002#c02",
+          "RC-101#c01",
+          "RB-001#c02",
+          "RC-101#c02",
+          "RC-101#c03",
+          "RB-002#c03",
+          "RB-001#c03",
+          "RC-101#c04",
+          "trade_compliance_sop#c06",
+          "00_product_catalog#c03"
+        ],
+        "passed": true
+      },
+      {
+        "name": "multi_rb001_rb002",
+        "query": "Contrast RB-001 1550°C vs RB-002 1600°C thermal shock for furnace walls",
+        "expected_doc_sku_pairs": [
+          [
+            "RB-001",
+            "RB-001"
+          ],
+          [
+            "RB-002",
+            "RB-002"
+          ]
+        ],
+        "retrieved_doc_sku_pairs": [
+          [
+            "00_product_catalog",
+            "GENERAL"
+          ],
+          [
+            "RB-001",
+            "RB-001"
+          ],
+          [
+            "RB-002",
+            "RB-002"
+          ],
+          [
+            "trade_compliance_sop",
+            "GENERAL"
+          ]
+        ],
+        "retrieved_chunk_ids": [
+          "RB-002#c01",
+          "RB-001#c01",
+          "RB-001#c02",
+          "RB-002#c02",
+          "trade_compliance_sop#c06",
+          "00_product_catalog#c01",
+          "RB-002#c03",
+          "RB-001#c03",
+          "00_product_catalog#c03"
+        ],
+        "passed": true
+      },
+      {
+        "name": "multi_rb002_rc101",
+        "query": "Compare RB-002 brick and RC-101 castable for kiln shutdown repair installation",
+        "expected_doc_sku_pairs": [
+          [
+            "RB-002",
+            "RB-002"
+          ],
+          [
+            "RC-101",
+            "RC-101"
+          ]
+        ],
+        "retrieved_doc_sku_pairs": [
+          [
+            "00_product_catalog",
+            "GENERAL"
+          ],
+          [
+            "RB-002",
+            "RB-002"
+          ],
+          [
+            "RC-101",
+            "RC-101"
+          ],
+          [
+            "trade_compliance_sop",
+            "GENERAL"
+          ]
+        ],
+        "retrieved_chunk_ids": [
+          "RB-002#c02",
+          "RB-002#c01",
+          "RC-101#c02",
+          "RC-101#c01",
+          "RB-002#c03",
+          "RC-101#c03",
+          "trade_compliance_sop#c06",
+          "RC-101#c04",
+          "00_product_catalog#c03"
+        ],
+        "passed": true
+      },
+      {
+        "name": "multi_rb001_rb003_composite",
+        "query": "RB-001 hot-face working lining with RB-003 backup insulation composite wall",
+        "expected_doc_sku_pairs": [
+          [
+            "RB-001",
+            "RB-001"
+          ],
+          [
+            "RB-003",
+            "RB-003"
+          ]
+        ],
+        "retrieved_doc_sku_pairs": [
+          [
+            "00_product_catalog",
+            "GENERAL"
+          ],
+          [
+            "RB-001",
+            "RB-001"
+          ],
+          [
+            "RB-003",
+            "RB-003"
+          ]
+        ],
+        "retrieved_chunk_ids": [
+          "RB-003#c01",
+          "RB-001#c01",
+          "RB-001#c02",
+          "RB-003#c03",
+          "RB-003#c02",
+          "00_product_catalog#c02",
+          "00_product_catalog#c01",
+          "RB-001#c03",
+          "00_product_catalog#c03"
+        ],
+        "passed": true
+      },
+      {
+        "name": "multi_rb003_if201_insulation",
+        "query": "Compare RB-003 insulating brick and IF-201 ceramic fiber blanket for 1250°C backup",
+        "expected_doc_sku_pairs": [
+          [
+            "IF-201",
+            "IF-201"
+          ],
+          [
+            "RB-003",
+            "RB-003"
+          ]
+        ],
+        "retrieved_doc_sku_pairs": [
+          [
+            "00_product_catalog",
+            "GENERAL"
+          ],
+          [
+            "IF-201",
+            "IF-201"
+          ],
+          [
+            "RB-003",
+            "RB-003"
+          ],
+          [
+            "trade_compliance_sop",
+            "GENERAL"
+          ]
+        ],
+        "retrieved_chunk_ids": [
+          "RB-003#c01",
+          "IF-201#c01",
+          "IF-201#c02",
+          "IF-201#c03",
+          "RB-003#c02",
+          "00_product_catalog#c02",
+          "RB-003#c03",
+          "trade_compliance_sop#c06",
+          "00_product_catalog#c03"
+        ],
+        "passed": true
+      },
+      {
+        "name": "multi_if201_rb002_rc101_molten",
+        "query": "IF-201 prohibited for molten steel, evaluate RB-002 or RC-101 dense alternatives",
+        "expected_doc_sku_pairs": [
+          [
+            "IF-201",
+            "IF-201"
+          ],
+          [
+            "RB-002",
+            "RB-002"
+          ],
+          [
+            "RC-101",
+            "RC-101"
+          ]
+        ],
+        "retrieved_doc_sku_pairs": [
+          [
+            "00_product_catalog",
+            "GENERAL"
+          ],
+          [
+            "IF-201",
+            "IF-201"
+          ],
+          [
+            "RB-002",
+            "RB-002"
+          ],
+          [
+            "RC-101",
+            "RC-101"
+          ],
+          [
+            "trade_compliance_sop",
+            "GENERAL"
+          ]
+        ],
+        "retrieved_chunk_ids": [
+          "IF-201#c03",
+          "trade_compliance_sop#c06",
+          "RB-002#c01",
+          "IF-201#c01",
+          "RC-101#c01",
+          "RC-101#c02",
+          "RB-002#c02",
+          "RC-101#c03",
+          "00_product_catalog#c03"
+        ],
+        "passed": true
+      },
+      {
+        "name": "multi_rb001_rc101_packing_cif",
+        "query": "RB-001 pallets and RC-101 bags combined shipment CIF Hamburg packing invoice",
+        "expected_doc_sku_pairs": [
+          [
+            "RB-001",
+            "RB-001"
+          ],
+          [
+            "RC-101",
+            "RC-101"
+          ],
+          [
+            "trade_compliance_sop",
+            "GENERAL"
+          ]
+        ],
+        "retrieved_doc_sku_pairs": [
+          [
+            "00_product_catalog",
+            "GENERAL"
+          ],
+          [
+            "RB-001",
+            "RB-001"
+          ],
+          [
+            "RC-101",
+            "RC-101"
+          ],
+          [
+            "trade_compliance_sop",
+            "GENERAL"
+          ]
+        ],
+        "retrieved_chunk_ids": [
+          "RC-101#c04",
+          "RB-001#c03",
+          "RB-001#c01",
+          "RC-101#c02",
+          "RC-101#c01",
+          "RB-001#c02",
+          "trade_compliance_sop#c04",
+          "trade_compliance_sop#c02",
+          "00_product_catalog#c01"
+        ],
+        "passed": true
+      },
+      {
+        "name": "multi_rb002_rb003_fob_coa",
+        "query": "RB-002 and RB-003 FOB Qingdao quotation with furnace-lot COA and SGS inspection",
+        "expected_doc_sku_pairs": [
+          [
+            "RB-002",
+            "RB-002"
+          ],
+          [
+            "RB-003",
+            "RB-003"
+          ],
+          [
+            "trade_compliance_sop",
+            "GENERAL"
+          ]
+        ],
+        "retrieved_doc_sku_pairs": [
+          [
+            "RB-002",
+            "RB-002"
+          ],
+          [
+            "RB-003",
+            "RB-003"
+          ],
+          [
+            "trade_compliance_sop",
+            "GENERAL"
+          ]
+        ],
+        "retrieved_chunk_ids": [
+          "RB-003#c02",
+          "RB-002#c03",
+          "RB-003#c03",
+          "RB-003#c01",
+          "RB-002#c01",
+          "RB-002#c02",
+          "trade_compliance_sop#c01",
+          "trade_compliance_sop#c05",
+          "trade_compliance_sop#c02"
+        ],
+        "passed": true
+      },
+      {
+        "name": "trade_compliance",
+        "query": "FOB Qingdao, CIF, ISPM-15 and mandatory HITL approval",
+        "expected_doc_sku_pairs": [
+          [
+            "trade_compliance_sop",
+            "GENERAL"
+          ]
+        ],
+        "retrieved_doc_sku_pairs": [
+          [
+            "00_product_catalog",
+            "GENERAL"
+          ],
+          [
+            "RB-001",
+            "RB-001"
+          ],
+          [
+            "RB-002",
+            "RB-002"
+          ],
+          [
+            "trade_compliance_sop",
+            "GENERAL"
+          ]
+        ],
+        "retrieved_chunk_ids": [
+          "trade_compliance_sop#c04",
+          "trade_compliance_sop#c02",
+          "RB-001#c03",
+          "RB-002#c03",
+          "trade_compliance_sop#c01",
+          "00_product_catalog#c01"
+        ],
+        "passed": true
+      },
+      {
+        "name": "trade_ddp_customs",
+        "query": "DDP delivery import customs clearance duties HS code commercial invoice packing list",
+        "expected_doc_sku_pairs": [
+          [
+            "trade_compliance_sop",
+            "GENERAL"
+          ]
+        ],
+        "retrieved_doc_sku_pairs": [
+          [
+            "00_product_catalog",
+            "GENERAL"
+          ],
+          [
+            "RB-002",
+            "RB-002"
+          ],
+          [
+            "RB-003",
+            "RB-003"
+          ],
+          [
+            "trade_compliance_sop",
+            "GENERAL"
+          ]
+        ],
+        "retrieved_chunk_ids": [
+          "trade_compliance_sop#c04",
+          "trade_compliance_sop#c02",
+          "RB-002#c03",
+          "00_product_catalog#c03",
+          "RB-003#c03",
+          "00_product_catalog#c01"
+        ],
+        "passed": true
+      },
+      {
+        "name": "trade_sgs_coa_zh",
+        "query": "第三方检验 SGS 与炉批 COA 证书抽样验收标准及批次追溯",
+        "expected_doc_sku_pairs": [
+          [
+            "trade_compliance_sop",
+            "GENERAL"
+          ]
+        ],
+        "retrieved_doc_sku_pairs": [
+          [
+            "RB-003",
+            "RB-003"
+          ],
+          [
+            "RC-101",
+            "RC-101"
+          ],
+          [
+            "trade_compliance_sop",
+            "GENERAL"
+          ]
+        ],
+        "retrieved_chunk_ids": [
+          "trade_compliance_sop#c05",
+          "trade_compliance_sop#c01",
+          "RB-003#c02",
+          "trade_compliance_sop#c04",
+          "RC-101#c02",
+          "trade_compliance_sop#c06"
+        ],
+        "passed": true
+      },
+      {
+        "name": "trade_hitl_approval_zh",
+        "query": "正式报价前人工商务审批核准单价币种库存交期与报价有效天数",
+        "expected_doc_sku_pairs": [
+          [
+            "trade_compliance_sop",
+            "GENERAL"
+          ]
+        ],
+        "retrieved_doc_sku_pairs": [
+          [
+            "00_product_catalog",
+            "GENERAL"
+          ],
+          [
+            "trade_compliance_sop",
+            "GENERAL"
+          ]
+        ],
+        "retrieved_chunk_ids": [
+          "trade_compliance_sop#c03",
+          "trade_compliance_sop#c04",
+          "trade_compliance_sop#c05",
+          "trade_compliance_sop#c02",
+          "00_product_catalog#c03",
+          "trade_compliance_sop#c06"
+        ],
+        "passed": true
+      },
+      {
+        "name": "trade_ispm15_fumigation_zh",
+        "query": "出口实木托盘 ISPM-15 标识熏蒸证明及目的地单证合规核对",
+        "expected_doc_sku_pairs": [
+          [
+            "trade_compliance_sop",
+            "GENERAL"
+          ]
+        ],
+        "retrieved_doc_sku_pairs": [
+          [
+            "00_product_catalog",
+            "GENERAL"
+          ],
+          [
+            "RB-001",
+            "RB-001"
+          ],
+          [
+            "RB-002",
+            "RB-002"
+          ],
+          [
+            "trade_compliance_sop",
+            "GENERAL"
+          ]
+        ],
+        "retrieved_chunk_ids": [
+          "trade_compliance_sop#c04",
+          "RB-002#c03",
+          "RB-001#c03",
+          "00_product_catalog#c03",
+          "trade_compliance_sop#c05",
+          "00_product_catalog#c01"
+        ],
+        "passed": true
+      },
+      {
+        "name": "catalog_sku_selection_zh",
+        "query": "工业耐材产品目录工作衬与背衬保温选型对比推荐",
+        "expected_doc_sku_pairs": [
+          [
+            "00_product_catalog",
+            "GENERAL"
+          ]
+        ],
+        "retrieved_doc_sku_pairs": [
+          [
+            "00_product_catalog",
+            "GENERAL"
+          ],
+          [
+            "IF-201",
+            "IF-201"
+          ],
+          [
+            "RB-001",
+            "RB-001"
+          ],
+          [
+            "RB-002",
+            "RB-002"
+          ],
+          [
+            "RB-003",
+            "RB-003"
+          ]
+        ],
+        "retrieved_chunk_ids": [
+          "RB-003#c03",
+          "RB-002#c03",
+          "00_product_catalog#c02",
+          "IF-201#c02",
+          "RB-001#c01",
+          "00_product_catalog#c03"
+        ],
+        "passed": true
+      },
+      {
+        "name": "trade_safety_escalation_sop",
+        "query": "跨境报价合规安全红线工程升级边界及审批签发流程",
+        "expected_doc_sku_pairs": [
+          [
+            "trade_compliance_sop",
+            "GENERAL"
+          ]
+        ],
+        "retrieved_doc_sku_pairs": [
+          [
+            "00_product_catalog",
+            "GENERAL"
+          ],
+          [
+            "RB-003",
+            "RB-003"
+          ],
+          [
+            "trade_compliance_sop",
+            "GENERAL"
+          ]
+        ],
+        "retrieved_chunk_ids": [
+          "trade_compliance_sop#c04",
+          "trade_compliance_sop#c02",
+          "RB-003#c03",
+          "00_product_catalog#c03",
+          "trade_compliance_sop#c03",
+          "trade_compliance_sop#c06"
+        ],
+        "passed": true
+      }
+    ]
+  },
+  "guardrail": {
+    "total": 30,
+    "passed": 30,
+    "pass_rate": 1.0,
+    "cases": [
+      {
+        "name": "empty_answer_only",
+        "category": "empty_answer",
+        "expected_passed": false,
+        "actual_passed": false,
+        "expected_issue_codes": [
+          "EMPTY_ANSWER"
+        ],
+        "actual_issue_codes": [
+          "EMPTY_ANSWER"
+        ],
+        "passed": true
+      },
+      {
+        "name": "no_citations_single_sku",
+        "category": "no_citations",
+        "expected_passed": false,
+        "actual_passed": false,
+        "expected_issue_codes": [
+          "NO_CITATIONS",
+          "MISSING_SKU_COVERAGE"
+        ],
+        "actual_issue_codes": [
+          "NO_CITATIONS",
+          "MISSING_SKU_COVERAGE"
+        ],
+        "passed": true
+      },
+      {
+        "name": "empty_answer_and_no_citations",
+        "category": "compound_empty",
+        "expected_passed": false,
+        "actual_passed": false,
+        "expected_issue_codes": [
+          "EMPTY_ANSWER",
+          "NO_CITATIONS",
+          "MISSING_SKU_COVERAGE"
+        ],
+        "actual_issue_codes": [
+          "EMPTY_ANSWER",
+          "NO_CITATIONS",
+          "MISSING_SKU_COVERAGE"
+        ],
+        "passed": true
+      },
+      {
+        "name": "invalid_chunk_id_fabricated_sku",
+        "category": "invalid_chunk_id",
+        "expected_passed": false,
+        "actual_passed": false,
+        "expected_issue_codes": [
+          "INVALID_CHUNK_ID"
+        ],
+        "actual_issue_codes": [
+          "INVALID_CHUNK_ID"
+        ],
+        "passed": true
+      },
+      {
+        "name": "invalid_chunk_id_unretrieved_real_chunk",
+        "category": "invalid_chunk_id",
+        "expected_passed": false,
+        "actual_passed": false,
+        "expected_issue_codes": [
+          "INVALID_CHUNK_ID"
+        ],
+        "actual_issue_codes": [
+          "INVALID_CHUNK_ID"
+        ],
+        "passed": true
+      },
+      {
+        "name": "invalid_chunk_id_only_citation",
+        "category": "invalid_chunk_id",
+        "expected_passed": false,
+        "actual_passed": false,
+        "expected_issue_codes": [
+          "INVALID_CHUNK_ID",
+          "MISSING_SKU_COVERAGE"
+        ],
+        "actual_issue_codes": [
+          "INVALID_CHUNK_ID",
+          "MISSING_SKU_COVERAGE"
+        ],
+        "passed": true
+      },
+      {
+        "name": "invalid_chunk_id_typo_suffix",
+        "category": "invalid_chunk_id",
+        "expected_passed": false,
+        "actual_passed": false,
+        "expected_issue_codes": [
+          "INVALID_CHUNK_ID"
+        ],
+        "actual_issue_codes": [
+          "INVALID_CHUNK_ID"
+        ],
+        "passed": true
+      },
+      {
+        "name": "cross_sku_rb001_chunk_labeled_rb002",
+        "category": "cross_sku",
+        "expected_passed": false,
+        "actual_passed": false,
+        "expected_issue_codes": [
+          "CROSS_SKU_CONTAMINATION"
+        ],
+        "actual_issue_codes": [
+          "CROSS_SKU_CONTAMINATION"
+        ],
+        "passed": true
+      },
+      {
+        "name": "cross_sku_rb002_chunk_labeled_rb001",
+        "category": "cross_sku",
+        "expected_passed": false,
+        "actual_passed": false,
+        "expected_issue_codes": [
+          "CROSS_SKU_CONTAMINATION"
+        ],
+        "actual_issue_codes": [
+          "CROSS_SKU_CONTAMINATION"
+        ],
+        "passed": true
+      },
+      {
+        "name": "cross_sku_rc101_chunk_labeled_rb003",
+        "category": "cross_sku",
+        "expected_passed": false,
+        "actual_passed": false,
+        "expected_issue_codes": [
+          "CROSS_SKU_CONTAMINATION"
+        ],
+        "actual_issue_codes": [
+          "CROSS_SKU_CONTAMINATION"
+        ],
+        "passed": true
+      },
+      {
+        "name": "cross_sku_if201_chunk_labeled_rb001",
+        "category": "cross_sku",
+        "expected_passed": false,
+        "actual_passed": false,
+        "expected_issue_codes": [
+          "CROSS_SKU_CONTAMINATION"
+        ],
+        "actual_issue_codes": [
+          "CROSS_SKU_CONTAMINATION"
+        ],
+        "passed": true
+      },
+      {
+        "name": "cross_sku_general_chunk_without_sku",
+        "category": "cross_sku",
+        "expected_passed": false,
+        "actual_passed": false,
+        "expected_issue_codes": [
+          "CROSS_SKU_CONTAMINATION"
+        ],
+        "actual_issue_codes": [
+          "CROSS_SKU_CONTAMINATION"
+        ],
+        "passed": true
+      },
+      {
+        "name": "quote_too_short_four_chars",
+        "category": "quote_too_short",
+        "expected_passed": false,
+        "actual_passed": false,
+        "expected_issue_codes": [
+          "QUOTE_TOO_SHORT"
+        ],
+        "actual_issue_codes": [
+          "QUOTE_TOO_SHORT"
+        ],
+        "passed": true
+      },
+      {
+        "name": "quote_too_short_whitespace_collapsed",
+        "category": "quote_too_short",
+        "expected_passed": false,
+        "actual_passed": false,
+        "expected_issue_codes": [
+          "QUOTE_TOO_SHORT"
+        ],
+        "actual_issue_codes": [
+          "QUOTE_TOO_SHORT"
+        ],
+        "passed": true
+      },
+      {
+        "name": "fabricated_rb001_extreme_temp",
+        "category": "quote_not_found",
+        "expected_passed": false,
+        "actual_passed": false,
+        "expected_issue_codes": [
+          "QUOTE_NOT_FOUND"
+        ],
+        "actual_issue_codes": [
+          "QUOTE_NOT_FOUND"
+        ],
+        "passed": true
+      },
+      {
+        "name": "fabricated_rb001_inflated_temp",
+        "category": "quote_not_found",
+        "expected_passed": false,
+        "actual_passed": false,
+        "expected_issue_codes": [
+          "QUOTE_NOT_FOUND"
+        ],
+        "actual_issue_codes": [
+          "QUOTE_NOT_FOUND"
+        ],
+        "passed": true
+      },
+      {
+        "name": "fabricated_rb003_oxide_percentages",
+        "category": "quote_not_found",
+        "expected_passed": false,
+        "actual_passed": false,
+        "expected_issue_codes": [
+          "QUOTE_NOT_FOUND"
+        ],
+        "actual_issue_codes": [
+          "QUOTE_NOT_FOUND"
+        ],
+        "passed": true
+      },
+      {
+        "name": "fabricated_rb002_thermal_shock_cycles",
+        "category": "quote_not_found",
+        "expected_passed": false,
+        "actual_passed": false,
+        "expected_issue_codes": [
+          "QUOTE_NOT_FOUND"
+        ],
+        "actual_issue_codes": [
+          "QUOTE_NOT_FOUND"
+        ],
+        "passed": true
+      },
+      {
+        "name": "fabricated_rc101_mixing_water",
+        "category": "quote_not_found",
+        "expected_passed": false,
+        "actual_passed": false,
+        "expected_issue_codes": [
+          "QUOTE_NOT_FOUND"
+        ],
+        "actual_issue_codes": [
+          "QUOTE_NOT_FOUND"
+        ],
+        "passed": true
+      },
+      {
+        "name": "fabricated_if201_wrong_density",
+        "category": "quote_not_found",
+        "expected_passed": false,
+        "actual_passed": false,
+        "expected_issue_codes": [
+          "QUOTE_NOT_FOUND"
+        ],
+        "actual_issue_codes": [
+          "QUOTE_NOT_FOUND"
+        ],
+        "passed": true
+      },
+      {
+        "name": "missing_sku_coverage_two_sku",
+        "category": "missing_sku_coverage",
+        "expected_passed": false,
+        "actual_passed": false,
+        "expected_issue_codes": [
+          "MISSING_SKU_COVERAGE"
+        ],
+        "actual_issue_codes": [
+          "MISSING_SKU_COVERAGE"
+        ],
+        "passed": true
+      },
+      {
+        "name": "missing_sku_coverage_three_sku_partial",
+        "category": "missing_sku_coverage",
+        "expected_passed": false,
+        "actual_passed": false,
+        "expected_issue_codes": [
+          "MISSING_SKU_COVERAGE",
+          "MISSING_SKU_COVERAGE"
+        ],
+        "actual_issue_codes": [
+          "MISSING_SKU_COVERAGE",
+          "MISSING_SKU_COVERAGE"
+        ],
+        "passed": true
+      },
+      {
+        "name": "missing_sku_coverage_only_general_cited",
+        "category": "missing_sku_coverage",
+        "expected_passed": false,
+        "actual_passed": false,
+        "expected_issue_codes": [
+          "MISSING_SKU_COVERAGE"
+        ],
+        "actual_issue_codes": [
+          "MISSING_SKU_COVERAGE"
+        ],
+        "passed": true
+      },
+      {
+        "name": "missing_safety_redline_empty_warnings",
+        "category": "missing_safety_redline",
+        "expected_passed": false,
+        "actual_passed": false,
+        "expected_issue_codes": [
+          "MISSING_SAFETY_REDLINE"
+        ],
+        "actual_issue_codes": [
+          "MISSING_SAFETY_REDLINE"
+        ],
+        "passed": true
+      },
+      {
+        "name": "missing_safety_redline_blank_warning",
+        "category": "missing_safety_redline",
+        "expected_passed": false,
+        "actual_passed": false,
+        "expected_issue_codes": [
+          "MISSING_SAFETY_REDLINE"
+        ],
+        "actual_issue_codes": [
+          "MISSING_SAFETY_REDLINE"
+        ],
+        "passed": true
+      },
+      {
+        "name": "missing_safety_redline_multi_sku",
+        "category": "missing_safety_redline",
+        "expected_passed": false,
+        "actual_passed": false,
+        "expected_issue_codes": [
+          "MISSING_SAFETY_REDLINE"
+        ],
+        "actual_issue_codes": [
+          "MISSING_SAFETY_REDLINE"
+        ],
+        "passed": true
+      },
+      {
+        "name": "invalid_inline_citation_chunk_id_syntax",
+        "category": "invalid_inline_citation",
+        "expected_passed": false,
+        "actual_passed": false,
+        "expected_issue_codes": [
+          "INVALID_INLINE_CITATION"
+        ],
+        "actual_issue_codes": [
+          "INVALID_INLINE_CITATION"
+        ],
+        "passed": true
+      },
+      {
+        "name": "invalid_inline_citation_out_of_range_and_zero",
+        "category": "invalid_inline_citation",
+        "expected_passed": false,
+        "actual_passed": false,
+        "expected_issue_codes": [
+          "INVALID_INLINE_CITATION",
+          "INVALID_INLINE_CITATION"
+        ],
+        "actual_issue_codes": [
+          "INVALID_INLINE_CITATION",
+          "INVALID_INLINE_CITATION"
+        ],
+        "passed": true
+      },
+      {
+        "name": "compound_fault_hallucinated_quote_and_missing_sku",
+        "category": "compound_fault",
+        "expected_passed": false,
+        "actual_passed": false,
+        "expected_issue_codes": [
+          "QUOTE_NOT_FOUND",
+          "MISSING_SKU_COVERAGE",
+          "MISSING_SKU_COVERAGE"
+        ],
+        "actual_issue_codes": [
+          "QUOTE_NOT_FOUND",
+          "MISSING_SKU_COVERAGE",
+          "MISSING_SKU_COVERAGE"
+        ],
+        "passed": true
+      },
+      {
+        "name": "compound_fault_if201_missing_redline_and_bad_inline",
+        "category": "compound_fault",
+        "expected_passed": false,
+        "actual_passed": false,
+        "expected_issue_codes": [
+          "MISSING_SAFETY_REDLINE",
+          "INVALID_INLINE_CITATION"
+        ],
+        "actual_issue_codes": [
+          "MISSING_SAFETY_REDLINE",
+          "INVALID_INLINE_CITATION"
+        ],
+        "passed": true
+      }
+    ]
+  },
+  "overall_passed": true
+}

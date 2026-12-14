@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RefractoryIQ · 模拟客户发消息</title>
+  <link rel="stylesheet" href="/static/css/console.css?v=2">
+  <link rel="stylesheet" href="/static/css/auth-gate.css?v=1">
+</head>
+<body class="auth-locked">
+  <header class="topbar">
+    <div class="topbar-left">
+      <div class="brand">
+        <svg class="brand-mark" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M12 2L20.5 7V17L12 22L3.5 17V7L12 2Z" stroke="currentColor" stroke-width="1.8"/>
+          <path d="M12 6.5L16.5 15.5H7.5L12 6.5Z" fill="currentColor" fill-opacity="0.16" stroke="currentColor" stroke-width="1.5"/>
+        </svg>
+        <strong>RefractoryIQ</strong>
+      </div>
+      <span class="topbar-divider" aria-hidden="true">/</span>
+      <span class="topbar-title">模拟客户发消息</span>
+    </div>
+    <button id="demo-logout-btn" class="topbar-logout-btn" type="button" hidden>退出体验</button>
+    <a class="back-link" href="/">← 返回销售工作台</a>
+  </header>
+
+  <div class="sim-shell">
+    <!-- Left Sidebar: New Customer Trigger + Existing Customers -->
+    <aside class="sim-sidebar" aria-label="客户身份列表">
+      <div class="sim-sidebar-top">
+        <button id="new-customer-btn" class="new-customer-btn" type="button">
+          <span>＋ 新建客户发消息</span>
+        </button>
+      </div>
+      <div class="sim-queue-head">
+        <span>已有客户对话</span>
+        <span id="sim-thread-count" class="queue-count">0</span>
+      </div>
+      <div id="sim-thread-list" class="sim-thread-list" aria-live="polite"></div>
+    </aside>
+
+    <!-- Right Main Pane: New Customer Inquiry Form OR Customer Follow-Up Mailbox -->
+    <main class="sim-main">
+      <div id="sim-toast" class="sim-toast" hidden>
+        <span id="sim-toast-text"></span>
+        <a class="toast-link" href="/">去工作台查看 →</a>
+      </div>
+
+      <!-- View 1: Simulate a New Customer Sending an Inquiry -->
+      <section id="new-inquiry-view" class="sim-panel-wrap">
+        <div class="sim-card">
+          <div class="sim-card-head">
+            <div>
+              <h1>模拟新客户发送询盘</h1>
+              <p class="muted small">提交后将自动进入销售工作台，触发 AI 规格检索、证据校验与未读蓝点提醒。</p>
+            </div>
+          </div>
+
+          <div class="preset-section">
+            <div class="small muted">快捷填入典型客户场景：</div>
+            <div id="sim-preset-pills" class="preset-pills" aria-live="polite"></div>
+          </div>
+
+          <form id="new-inquiry-form" class="sim-form">
+            <div class="form-row">
+              <label>客户姓名
+                <input name="customer_name" placeholder="例如：Lucas Meyer" required>
+              </label>
+              <label>客户公司
+                <input name="company" placeholder="例如：Nordic Steel &amp; Kiln GmbH" required>
+              </label>
+            </div>
+            <label>邮件主题
+              <input name="email_subject" placeholder="例如：RFQ for 25 tons of RB-002 SK-38 brick CIF Hamburg" required>
+            </label>
+            <label>客户邮件正文
+              <textarea name="email_body" rows="6" placeholder="输入客户询盘内容（型号、工况温度、数量、贸易术语、目的港或技术问题）..." required></textarea>
+            </label>
+            <div class="sim-form-actions">
+              <span id="new-inquiry-status" class="muted small" aria-live="polite"></span>
+              <button id="submit-new-inquiry-btn" class="primary-btn" type="submit">以客户身份发送询盘 ↗</button>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <!-- View 2: Simulate an Existing Customer Replying in an Active Thread -->
+      <section id="reply-thread-view" class="reply-thread-view" hidden>
+        <div id="sim-messages" class="sim-messages" aria-live="polite"></div>
+
+        <div class="sim-composer-dock">
+          <form id="sim-reply-form" class="sim-composer">
+            <textarea name="message" rows="2" placeholder="以该客户身份继续发消息（Enter 发送，Shift+Enter 换行）..." required></textarea>
+            <button id="submit-sim-reply-btn" class="send-circle-btn" type="submit" aria-label="以客户身份发送">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </button>
+          </form>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script type="module" src="/static/js/console.js?v=8"></script>
+</body>
+</html>

@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RefractoryIQ · 工业耐材外贸智能报价助手</title>
+  <link rel="stylesheet" href="/static/css/workbench.css?v=35">
+  <link rel="stylesheet" href="/static/css/auth-gate.css?v=1">
+</head>
+<body class="auth-locked">
+  <header class="topbar">
+    <div class="topbar-left">
+      <div class="brand">
+        <svg class="brand-mark" width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M12 2L20.5 7V17L12 22L3.5 17V7L12 2Z" stroke="currentColor" stroke-width="1.8"/>
+          <path d="M12 6.5L16.5 15.5H7.5L12 6.5Z" fill="currentColor" fill-opacity="0.16" stroke="currentColor" stroke-width="1.5"/>
+        </svg>
+        <strong>RefractoryIQ</strong>
+      </div>
+      <span class="topbar-divider" aria-hidden="true">/</span>
+      <span id="topbar-thread-title" class="topbar-title">询盘工作台</span>
+    </div>
+    <button id="demo-logout-btn" class="topbar-logout-btn" type="button" hidden>退出体验</button>
+  </header>
+
+  <div id="ag-shell" class="ag-shell">
+    <!-- Left Sidebar: Pure Business Inquiry Queue -->
+    <aside class="ag-sidebar" aria-label="询盘列表">
+      <div class="sidebar-queue">
+        <div class="queue-header">
+          <div class="queue-title-group">
+            <span>询盘列表</span>
+            <span id="inquiry-count" class="queue-count">0</span>
+          </div>
+          <div class="queue-controls">
+            <button
+              id="new-folder-btn"
+              class="queue-icon-btn new-folder-btn"
+              type="button"
+              aria-label="新建文件夹"
+              title="新建文件夹"
+            >
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path>
+                <line x1="12" y1="11" x2="12" y2="17"></line>
+                <line x1="9" y1="14" x2="15" y2="14"></line>
+              </svg>
+            </button>
+            <button
+              id="filter-trigger-btn"
+              class="queue-icon-btn filter-trigger-btn"
+              type="button"
+              aria-expanded="false"
+              aria-controls="liquid-filter-drawer"
+              title="按状态筛选"
+            >
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"></polygon>
+              </svg>
+              <span id="filter-trigger-label">全部</span>
+              <svg class="filter-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+            <button
+              id="sort-time-btn"
+              class="queue-icon-btn sort-time-btn"
+              type="button"
+              data-order="desc"
+              aria-label="切换按时间排序"
+              title="时间排序：最新优先"
+            >
+              <svg width="18" height="15" viewBox="0 0 24 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="7.5" cy="9" r="5.5"></circle>
+                <polyline points="7.5 6 7.5 9 9.5 10.2"></polyline>
+                <path class="sort-arrow-up" d="M16.5 3.5V14M16.5 3.5L14.2 5.8M16.5 3.5L18.8 5.8"></path>
+                <path class="sort-arrow-down" d="M21 14.5V4M21 14.5L18.7 12.2M21 14.5L23.3 12.2"></path>
+              </svg>
+            </button>
+          </div>
+        </div>
+        <div id="liquid-filter-drawer" class="liquid-filter-drawer" aria-hidden="true">
+          <div id="inquiry-filters" class="liquid-glass-track" role="group" aria-label="按状态筛选询盘">
+            <span id="liquid-glass-thumb" class="liquid-glass-thumb" aria-hidden="true"></span>
+            <button type="button" data-filter="all" class="active" aria-pressed="true">全部</button>
+            <button type="button" data-filter="pending_review" aria-pressed="false">
+              <span class="filter-dot" data-dot="pending_review" aria-hidden="true"></span>
+              <span>待处理</span>
+            </button>
+            <button type="button" data-filter="approved" aria-pressed="false">
+              <span class="filter-dot" data-dot="approved" aria-hidden="true"></span>
+              <span>已签发</span>
+            </button>
+            <button type="button" data-filter="blocked" aria-pressed="false">
+              <span class="filter-dot" data-dot="blocked" aria-hidden="true"></span>
+              <span>需人工复核</span>
+            </button>
+            <button type="button" data-filter="rejected" aria-pressed="false">
+              <span class="filter-dot" data-dot="rejected" aria-hidden="true"></span>
+              <span>已拒绝</span>
+            </button>
+          </div>
+        </div>
+        <form id="new-folder-form" class="new-folder-form" hidden>
+          <input id="new-folder-input" name="name" type="text" maxlength="40" placeholder="输入文件夹名称（Enter 确认）" autocomplete="off">
+          <button class="folder-inline-save" type="submit" title="创建">确定</button>
+          <button id="cancel-new-folder-btn" class="folder-inline-cancel" type="button" title="取消">取消</button>
+        </form>
+        <div id="inquiry-list" class="conv-list" aria-live="polite"></div>
+      </div>
+
+      <div class="sidebar-footer">
+        <a class="console-link" href="/console">模拟客户发消息 →</a>
+      </div>
+    </aside>
+
+    <!-- Center Pane: Pure Business Conversation + Left-Edge Minimal Tick-Mark Rail -->
+    <main class="ag-main" aria-label="询盘对话与报价处理">
+      <!-- Minimal Horizontal Tick-Mark Turn Rail (fades in white card & labels on hover) -->
+      <nav id="turn-rail" class="turn-rail" aria-label="对话轮次导航" hidden>
+        <div id="turn-rail-list" class="turn-rail-list"></div>
+      </nav>
+
+      <div id="thread-scroll" class="thread-scroll">
+        <!-- Multi-Turn Conversation Thread -->
+        <div id="inquiry-detail" class="thread-column">
+          <div id="thread-empty" class="thread-empty" hidden>
+            <h2>选择左侧客户询盘查看详情</h2>
+            <p>系统将自动提取关键需求、引用受控产品规格书生成技术回复，并支持多轮追加澄清与商务报价签发。</p>
+          </div>
+
+          <div id="turns-container" class="turns-container"></div>
+
+          <!-- Escalation Notice for blocked status -->
+          <div id="commercial-pending-notice" class="notice-banner turn-agent" hidden>
+            <span id="notice-text"></span>
+          </div>
+
+          <!-- Simulated Sent Technical / Consultation Emails -->
+          <div id="sent-emails-container" class="sent-emails-stack turn-agent" hidden></div>
+
+          <!-- Approved / Rejected Formal Quotation Email Artifact Card -->
+          <section id="quotation-letter-card" class="artifact-card turn-agent" hidden>
+            <div class="artifact-head">
+              <div class="artifact-title">
+                <span class="badge sent-blue">已发送报价邮件</span>
+                <div id="quotation-terms-strip" class="terms-strip"></div>
+              </div>
+              <button id="copy-letter-btn" class="ghost-btn small" type="button">复制邮件全文</button>
+            </div>
+            <pre id="quotation-letter" class="verbatim letter-body"></pre>
+          </section>
+        </div>
+      </div>
+
+      <!-- Antigravity /grill-me-Style Floating Dock + Pop-Up Sheet -->
+      <div id="floating-dock" class="floating-dock" hidden>
+        <div class="floating-dock-inner">
+          <button
+            id="scroll-bottom-btn"
+            class="scroll-bottom-btn"
+            type="button"
+            aria-label="回到底部最新消息"
+            title="回到底部最新消息"
+            aria-hidden="true"
+            tabindex="-1"
+          >
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="12" y1="5" x2="12" y2="19"></line>
+              <polyline points="19 12 12 19 5 12"></polyline>
+            </svg>
+          </button>
+          <div id="dock-proposal-tray" class="dock-proposal-tray collapsed" hidden>
+            <div id="dock-proposal-bar" class="dock-proposal-bar">
+              <div class="dock-bar-left">
+                <button id="generate-draft-btn" class="dock-generate-btn" type="button">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3z"></path>
+                  </svg>
+                  <span id="generate-draft-btn-label">AI生成邮件草稿</span>
+                </button>
+              </div>
+              <button id="dock-toggle-btn" class="dock-toggle-btn" type="button" aria-expanded="false" aria-controls="dock-proposal-body">
+                <span id="dock-toggle-label" class="dock-toggle-label">展开</span>
+                <svg class="dock-chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </button>
+            </div>
+            <div id="dock-proposal-body" class="dock-proposal-body">
+              <div class="dock-proposal-clip">
+                <!-- Unified Editable Outbound Email Draft Card -->
+                <section id="email-draft-card" class="dock-card-inner">
+                  <form id="email-draft-form">
+                    <fieldset class="form-grid" disabled>
+                      <label>发件人
+                        <input name="sender" required>
+                      </label>
+                      <label>收件人
+                        <input name="recipient" required>
+                      </label>
+                      <label class="span-all">邮件主题
+                        <input name="subject" required>
+                      </label>
+                      <div id="draft-error-banner" class="draft-error-banner span-all" role="alert" hidden></div>
+                      <label class="span-all">
+                        <span>邮件正文草稿（英文 · 发送前请替换 [INSERT ...] 待填项）</span>
+                        <div class="draft-body-wrap">
+                          <textarea name="body" rows="9" placeholder="点击左上角「AI生成邮件草稿」按钮自动生成，或直接在此手动编辑英文邮件正文…" required></textarea>
+                          <div id="draft-loading-overlay" class="draft-loading-overlay" hidden aria-live="polite">
+                            <span class="draft-spinner" aria-hidden="true"></span>
+                            <span class="draft-loading-text">正在执行：判断客户目的 → 生成草稿 → AI 审核…</span>
+                          </div>
+                        </div>
+                      </label>
+                      <div class="hitl-actions span-all">
+                        <button id="copy-draft-btn" class="ghost-btn" type="button">复制草稿</button>
+                        <button id="send-draft-btn" class="primary-btn" type="submit">模拟发送邮件 ↗</button>
+                      </div>
+                    </fieldset>
+                  </form>
+                </section>
+              </div>
+            </div>
+          </div>
+
+          <form id="followup-form" class="floating-composer">
+            <textarea name="message" rows="2" placeholder="补充客户新要求，或向报价助手微调建议（Enter 发送，Shift+Enter 换行）..." required></textarea>
+            <button id="submit-followup-btn" class="send-circle-btn" type="submit" aria-label="发送给报价助手" title="发送 (Enter)">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </button>
+          </form>
+        </div>
+      </div>
+    </main>
+
+    <!-- Right Pop-out Codex-Style Citation Card (opens ONLY when user clicks a citation in AI reply) -->
+    <aside id="citation-panel" class="citation-card-pane" aria-label="规格依据原文" hidden>
+      <div class="cite-pane-head">
+        <div class="cite-pane-title-wrap">
+          <span id="cite-panel-badge" class="badge verified">SKU</span>
+          <div class="cite-pane-titles">
+            <h2 id="cite-panel-title">规格依据原文</h2>
+            <span id="cite-panel-doc-name" class="muted small"></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="cite-pane-body">
+        <div class="cite-callout">
+          <div class="cite-callout-label">引用条款摘要</div>
+          <blockquote id="cite-panel-quote" class="cite-callout-quote"></blockquote>
+        </div>
+
+        <article id="cite-panel-content" class="source-content verbatim" aria-live="polite"></article>
+      </div>
+    </aside>
+  </div>
+
+  <div id="folder-assign-menu" class="folder-assign-menu" role="menu" hidden></div>
+  <script type="module" src="/static/js/app.js?v=50"></script>
+</body>
+</html>

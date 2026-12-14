@@ -1,0 +1,17 @@
+[project]
+name = "refractory-iq"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi",
+    "uvicorn",
+    "langgraph",
+    "langgraph-checkpoint-sqlite",
+    "langchain-chroma",
+    "langchain-huggingface",
+    "langchain-openai",
+    "sentence-transformers",
+    "pydantic",
+    "python-dotenv",
+    "httpx",
+]

@@ -1,0 +1,12 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+data/*.sqlite*
+data/chroma/
+.pytest_cache/
+.git/
+tests/
+deploy/
+*.zip
+*.rar
